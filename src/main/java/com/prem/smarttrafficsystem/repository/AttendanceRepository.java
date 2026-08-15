@@ -1,0 +1,7 @@
+package com.prem.smarttrafficsystem.repository;
+
+import com.prem.smarttrafficsystem.entity.Attendance;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+public interface AttendanceRepository extends JpaRepository<Attendance, Long> {
+}

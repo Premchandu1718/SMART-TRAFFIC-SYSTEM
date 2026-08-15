@@ -1,0 +1,20 @@
+package com.prem.smarttrafficsystem.dto.parking;
+
+import lombok.AllArgsConstructor;
+import lombok.Getter;
+import lombok.Setter;
+
+import java.time.LocalDateTime;
+
+@Getter
+@Setter
+@AllArgsConstructor
+public class BookParkingResponse {
+    private String bookingId;
+    private String slotNumber;
+    private String parkingName;
+    private LocalDateTime from;
+    private LocalDateTime to;
+    private double fare;
+    private String currency;
+}
