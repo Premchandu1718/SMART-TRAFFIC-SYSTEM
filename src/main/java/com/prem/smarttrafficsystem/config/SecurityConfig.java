@@ -61,8 +61,10 @@ public class SecurityConfig {
         // Allow local React and deployed Vercel frontend
         configuration.setAllowedOrigins(List.of(
                 "http://localhost:3000",
-                "https://smart-traffic-system-eiqo0y3ty-prem-chandus-projects.vercel.app"
+                "https://smart-traffic-system-eiqo0y3ty-prem-chandus-projects.vercel.app",
+                "https://smart-traffic-system-gamma.vercel.app"
         ));
+
 
         configuration.setAllowedMethods(List.of(
                 "GET",
