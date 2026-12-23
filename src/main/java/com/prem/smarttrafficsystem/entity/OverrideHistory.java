@@ -30,6 +30,7 @@ public class OverrideHistory {
 
     private LocalDateTime at;
 
+    @Column(name = "override_until") // ✅ FIX: Avoid reserved SQL keyword
     private LocalDateTime until;
 
     @ManyToOne(fetch = FetchType.LAZY)
